@@ -1,7 +1,7 @@
 # Filters
 
 ## Input text
-Example input: "1pill two( times per   day!"
+Example input: "1Pill two( times per   day!"
 Three filters are applied to input text in the following sequence:
 1. **Collapse whitespace**.
 Removes "unnecessary" whitespace. Result: "1Pill two( times per day!"
